@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ExploraMundo - Agencia de Viajes</title>
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+</head>
+<body>
+  <div class="site-grid">
+    <header class="site-header" role="banner">
+      <div class="banner-wrap">
+        <div class="banner-slides">
+          <img src="img/banner1.jpg" alt="Banner 1">
+          <img src="img/banner2.jpg" alt="Banner 2">
+          <img src="img/banner3.jpg" alt="Banner 3">
+        </div>
+        <h1 class="site-title">Descubre el mundo con nosotros</h1>
+      </div>
+    </header>
+
+    <main class="site-main" role="main">
+      <section class="columns">
+        <article class="col destino">
+          <h2>Destinos</h2>
+          <p>París, la ciudad del amor, ofrece monumentos icónicos, exquisita gastronomía y un ambiente inolvidable que enamora a cada visitante.</p>
+          <img src="img/image1.jpg" alt="Destino" class="responsive-img">
+        </article>
+
+        <article class="col experiencia">
+          <h2>Experiencias</h2>
+          <p>Las Maldivas son el destino perfecto para quienes buscan playas paradisíacas, aguas cristalinas y una experiencia de relajación total.</p>
+          <img src="img/image2.jpg" alt="Experiencia" class="responsive-img highlight">
+        </article>
+
+        <aside class="col registro" aria-labelledby="reg-title">
+          <h2 id="reg-title">Regístrate</h2>
+          <form id="signup">
+            <label for="name">Nombre:</label>
+            <input id="name" name="name" type="text" required>
+
+            <label for="email">Email:</label>
+            <input id="email" name="email" type="email" required>
+
+            <button type="submit">Registrarse</button>
+          </form>
+        </aside>
+      </section>
+
+      <section class="info-extra">
+        <p>: <a href="/mnt/data/9de43d5a-1c10-4fd2-b19e-5aeac17afb31.pdf" target="_blank"></a></p>
+      </section>
+    </main>
+
+    <footer class="site-footer" role="contentinfo">
+      <div class="footer-inner">
+        <p>© 2025 ExploraMundo - Agencia de Viajes</p>
+        <p>Dirección: Calle de tu corazon </p>
+        <div class="social-icons">
+          <a href="#" aria-label="Facebook">Fb</a>
+          <a href="#" aria-label="Instagram">Ig</a>
+          <a href="#" aria-label="Twitter">Tw</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- jQuery (CDN) -->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="js/scripts.js"></script>
+</body>
+</html>

@@ -1,0 +1,65 @@
+/* Google Font Roboto used throughout */
+:root{
+  --accent:#1a6b8a;
+  --muted:#f2f2f2;
+  --card:#ffffff;
+  --dark:#222;
+}
+
+/* Reset & base */
+*{box-sizing:border-box}
+body{margin:0;font-family:'Roboto',system-ui,Segoe UI,Arial,sans-serif;background:linear-gradient(180deg,#d9eef5 0%, #e6f3f8 40%, #f6f9fb 100%);color:#222;}
+
+/* Grid layout for header/main/footer */
+.site-grid{display:grid;grid-template-areas:
+  "header"
+  "main"
+  "footer";
+grid-template-rows:auto 1fr auto;min-height:100vh;}
+
+/* Header / Banner */
+.site-header{grid-area:header;}
+.banner-wrap{position:relative;overflow:hidden;height:320px;background:#666;}
+.banner-slides{display:flex;width:300%;height:100%;animation:slide 12s linear infinite;}
+.banner-slides img{width:100%;object-fit:cover;height:320px;}
+@keyframes slide{
+  0%{transform:translateX(0);}
+  33%{transform:translateX(-33.3333%);}
+  66%{transform:translateX(-66.6666%);}
+  100%{transform:translateX(0);}
+}
+
+/* Animated title using keyframes */
+.site-title{position:absolute;left:0;right:0;top:28%;text-align:center;font-size:30px;color:#fff;font-weight:700;text-shadow:0 4px 12px rgba(0,0,0,0.6);animation:pop 4s ease-in-out infinite;}
+@keyframes pop{
+  0%{transform:scale(0.98);opacity:0.6;}
+  50%{transform:scale(1);opacity:1;}
+  100%{transform:scale(0.98);opacity:0.6;}
+}
+
+/* Main content */
+.site-main{grid-area:main;padding:28px 40px;}
+.columns{display:grid;grid-template-columns:1fr 1fr 1fr;gap:24px;align-items:start;}
+.col{background:var(--card);padding:18px;border-radius:10px;box-shadow:0 1px 0 rgba(0,0,0,0.05);}
+
+/* Images */
+.responsive-img{width:100%;height:auto;border-radius:8px;display:block;margin-top:12px;}
+.highlight{height:220px;background:#f8b2b2;object-fit:cover;}
+
+/* Form */
+form{display:flex;flex-direction:column;gap:10px;}
+input[type="text"],input[type="email"]{padding:8px;border:1px solid #ccc;border-radius:4px;}
+button{padding:8px 12px;background:var(--accent);border:none;color:#fff;border-radius:5px;cursor:pointer}
+
+/* Footer */
+.site-footer{grid-area:footer;background:#1e1e1e;color:#eee;padding:22px 40px;}
+.footer-inner{max-width:1000px;margin:0 auto;text-align:center;}
+.social-icons a{margin:0 8px;color:#fff;text-decoration:none}
+
+/* Responsive */
+@media (max-width:900px){
+  .columns{grid-template-columns:1fr; }
+  .banner-slides{animation:none;}
+  .banner-slides img{height:220px;}
+  .site-title{font-size:20px;top:30%;}
+}
